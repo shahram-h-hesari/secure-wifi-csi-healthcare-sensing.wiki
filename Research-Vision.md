@@ -1,4 +1,3 @@
-# Research Vision
 
 **Toward trustworthy, reproducible, and safety-aware WiFi CSI sensing for human-centered and aging-in-place applications.**
 
