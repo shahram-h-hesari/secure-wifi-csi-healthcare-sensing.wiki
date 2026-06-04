@@ -1,10 +1,12 @@
-Use the structured collaboration request form for research ideas, dataset suggestions, benchmark extensions, metric feedback, or technical collaboration:
+For public research collaboration, dataset suggestions, benchmark extensions, metric feedback, or technical discussion, use the structured GitHub collaboration request form:
 
 https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/new?template=collaboration_request.yml
 
-This form is the preferred starting point because it keeps requests organized and connected to the main research repository.
+For private, institutional, or restricted-data discussions, use the private collaboration inquiry form:
 
-For private, institutional, or restricted-data discussions, please use the contact information listed on the GitHub profile or request a private follow-up through GitHub.
+PRIVATE_FORM_LINK_HERE
+
+The GitHub form is best for open technical discussion. The private form is best for institutional inquiries, restricted datasets, unpublished work, or conversations that should not begin as a public GitHub issue.
 
 ---
 
@@ -55,14 +57,11 @@ For suggesting papers, datasets, code releases, adversarial robustness reference
 
 ## Best Ways to Engage
 
-The preferred starting point is a focused GitHub issue in the most relevant repository.
+The preferred starting point is the form that matches the request.
 
-Useful requests may include:
+Use the GitHub collaboration request form for open technical discussion, dataset suggestions, benchmark extensions, documentation feedback, and issue-based collaboration.
 
-* a dataset, paper, benchmark, or code suggestion
-* an extension to another dataset or sensing task
-* feedback on metadata, metrics, assumptions, or claim boundaries
-* a proposal for adversarial robustness, wireless security, or safety-aware evaluation work
+Use the private inquiry form for institutional conversations, restricted datasets, unpublished work, partnership discussion, or early translational research inquiries.
 
 ---
 
