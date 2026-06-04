@@ -1,9 +1,3 @@
-# Flagship Case Study: Fall Attack-Safety Demo
-
-**A public WiFi CSI research case study for clean, attacked, and defended fall-vs-non-fall safety-proxy evaluation.**
-
----
-
 ## Overview
 
 The flagship case study for this wiki is the **WiFi CSI Fall Attack-Safety Demo**.
