@@ -1,7 +1,3 @@
-**A practical guide to the dataset information needed for stronger WiFi CSI sensing evaluation, safety-aware metrics, and future collaboration.**
-
----
-
 ## Overview
 
 Data quality and metadata quality determine what a WiFi CSI sensing study can responsibly claim.
