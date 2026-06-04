@@ -1,9 +1,3 @@
-# Contact and Collaboration
-
-**Focused ways to connect around secure WiFi CSI sensing, adversarial robustness, dataset quality, and safety-aware research evaluation.**
-
----
-
 ## Main Links
 
 ### GitHub Profile
