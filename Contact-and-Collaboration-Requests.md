@@ -1,13 +1,3 @@
-## Purpose
-
-This page explains how to start a focused collaboration discussion around the Secure WiFi CSI Sensing Collaboration Wiki and its related repositories.
-
-The project welcomes research-oriented collaboration in WiFi CSI sensing, adversarial robustness, wireless security, dataset and metadata review, safety-aware metric translation, aging-in-place research, human-centered sensing, and open-source benchmark development.
-
-The best collaboration requests are specific, evidence-based, and connected to a dataset, method, metric, repository, or research question.
-
----
-
 ## Main Links
 
 ### GitHub Profile
@@ -70,17 +60,3 @@ The most useful ways to engage are:
 For most first contacts, opening a GitHub issue is the preferred starting point because it keeps the discussion organized and connected to the relevant repository.
 
 ---
-
-## What to Include in a Message or Issue
-
-A useful collaboration message should include:
-
-* the collaboration topic
-* the relevant repository or wiki page
-* a short summary of the idea
-* any relevant link to a dataset, paper, codebase, or prior work
-* what kind of feedback or next step is requested
-
-For dataset suggestions, helpful details include subject IDs, session IDs, room IDs, timestamps, event IDs, monitoring duration, annotation protocol, train/test split information, and license or reuse terms.
-
-For security or adversarial robustness suggestions, please clarify whether the idea is software-level, simulation-level, physical-layer, SDR-based, packet-level, preamble-level, or over-the-air.
