@@ -1,5 +1,3 @@
-# Research Roadmap
-
 **A staged roadmap for advancing WiFi CSI sensing from benchmark-style model evaluation toward stronger robustness, metadata quality, safety-aware metrics, and translational research readiness.**
 
 ---
