@@ -1,11 +1,3 @@
-# Contact and Collaboration
-
-**Submit focused collaboration requests related to secure WiFi CSI sensing, adversarial robustness, dataset quality, and safety-aware research evaluation.**
-
----
-
-## Submit a Collaboration Request
-
 For public research collaboration, dataset suggestions, benchmark extensions, metric feedback, or technical discussion, use the structured GitHub collaboration request form:
 
 [Submit a GitHub Collaboration Request](https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/new?template=collaboration_request.yml)
