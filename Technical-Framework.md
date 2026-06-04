@@ -1,7 +1,3 @@
-**A security-first and safety-aware evaluation framework for WiFi CSI sensing models under clean, attacked, and defended conditions.**
-
----
-
 ## Overview
 
 This page describes the technical framework behind the WiFi CSI sensing research workflow.
