@@ -1,5 +1,3 @@
-## Submit a Collaboration Request
-
 Use the structured collaboration request form for research ideas, dataset suggestions, benchmark extensions, metric feedback, or technical collaboration:
 
 https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/new?template=collaboration_request.yml
