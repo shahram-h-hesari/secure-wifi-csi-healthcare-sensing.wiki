@@ -69,8 +69,6 @@ For most first contacts, opening a GitHub issue is the preferred starting point 
 
 ## Submit a Collaboration Request
 
-A structured collaboration request form can be used for research ideas, dataset suggestions, benchmark extensions, and technical collaboration.
-
 Use the collaboration request form when available:
 
 https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/new?template=collaboration_request.yml
@@ -88,20 +86,6 @@ Suggested request topics include:
 * translational research discussion
 
 For private, institutional, or restricted-data discussions, please use the contact information listed on the GitHub profile or request a private follow-up through a GitHub issue.
-
----
-
-## What to Include
-
-A helpful request should briefly include:
-
-* who you are or what group you represent
-* the collaboration topic
-* the relevant repository or wiki page
-* any related dataset, paper, codebase, or project link
-* what kind of next step you are suggesting
-
-Focused requests are easier to review and respond to than broad general messages.
 
 ---
 
