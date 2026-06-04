@@ -176,14 +176,14 @@ This helps explain not only aggregate metric changes, but also how individual wi
 
 ---
 
-## Thesis-Ready Outputs
+## Research Outputs
 
-The standalone repository contains thesis-ready tables and figures generated from the completed experiment outputs.
+The standalone repository contains a structured set of research outputs generated from the completed experiment workflow.
 
 These outputs support review of:
 
-* baseline performance
-* attack degradation
+* baseline model behavior
+* attack-driven degradation
 * defense behavior
 * safety-proxy metric changes
 * confidence-safety patterns
@@ -192,7 +192,9 @@ These outputs support review of:
 * dataset and metadata limitations
 * output indexing and documentation status
 
-The wiki does not duplicate every table and figure. The standalone repository remains the complete artifact archive. This wiki summarizes the case study and connects it to the broader research and collaboration roadmap.
+The wiki does not duplicate every table, figure, script, and note. The standalone repository remains the complete artifact archive. This wiki summarizes the case study and connects it to the broader research and collaboration roadmap.
+
+This structure allows collaborators to inspect the workflow, review the assumptions, evaluate the outputs, and identify opportunities for extension to additional datasets, sensing tasks, and robustness methods.
 
 ---
 
