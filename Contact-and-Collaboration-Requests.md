@@ -1,11 +1,18 @@
+# Contact and Collaboration
+
+**Submit focused collaboration requests related to secure WiFi CSI sensing, adversarial robustness, dataset quality, and safety-aware research evaluation.**
+
+---
+
+## Submit a Collaboration Request
+
 For public research collaboration, dataset suggestions, benchmark extensions, metric feedback, or technical discussion, use the structured GitHub collaboration request form:
 
-https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/new?template=collaboration_request.yml
+[Submit a GitHub Collaboration Request](https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/new?template=collaboration_request.yml)
 
-For private, institutional, or restricted-data discussions, use the private collaboration inquiry form:
+For private, institutional, restricted-data, or early translational research inquiries, use the private collaboration inquiry form:
 
-[PRIVATE_FORM_LINK_HERE
-](https://docs.google.com/forms/d/e/1FAIpQLSefiSadKROniCT2C94EObJLVtUjIS8CGyzaNhPtcvWq5-n42Q/viewform?usp=publish-editor)
+[Submit a Private Collaboration Inquiry](https://docs.google.com/forms/d/e/1FAIpQLSefiSadKROniCT2C94EObJLVtUjIS8CGyzaNhPtcvWq5-n42Q/viewform?usp=publish-editor)
 
 The GitHub form is best for open technical discussion. The private form is best for institutional inquiries, restricted datasets, unpublished work, or conversations that should not begin as a public GitHub issue.
 
@@ -57,8 +64,6 @@ For suggesting papers, datasets, code releases, adversarial robustness reference
 ---
 
 ## Best Ways to Engage
-
-The preferred starting point is the form that matches the request.
 
 Use the GitHub collaboration request form for open technical discussion, dataset suggestions, benchmark extensions, documentation feedback, and issue-based collaboration.
 
