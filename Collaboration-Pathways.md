@@ -1,5 +1,3 @@
-# Collaboration Pathways
-
 **Collaboration opportunities for WiFi CSI sensing researchers, wireless security researchers, dataset owners, aging-technology groups, human-factors researchers, open-source contributors, and translational partners.**
 
 ---
