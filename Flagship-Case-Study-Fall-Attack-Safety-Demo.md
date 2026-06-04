@@ -24,15 +24,7 @@ Many WiFi CSI sensing papers report technical model performance using metrics su
 
 For fall-related sensing, a model error may correspond to a missed fall window, a false fall alarm, or a high-confidence missed fall prediction. These outcomes are more meaningful for aging-in-place research than accuracy alone.
 
-This case study demonstrates a practical workflow for connecting:
-
-* WiFi CSI activity-recognition data
-* clean machine-learning baseline evaluation
-* adversarial perturbation
-* defense evaluation
-* fall-vs-non-fall metric translation
-* confidence and error-pattern analysis
-* reproducible tables, figures, scripts, and notes
+This case study demonstrates a practical workflow for connecting WiFi CSI activity-recognition data, clean machine-learning baseline evaluation, adversarial perturbation, defense evaluation, fall-vs-non-fall metric translation, confidence analysis, error-pattern analysis, and reproducible research outputs.
 
 ---
 
@@ -79,10 +71,10 @@ The completed workflow includes:
 13. Confidence-safety analysis.
 14. Multiclass error-pathway analysis.
 15. Paired safety-state transition analysis.
-16. Thesis-ready table and figure generation.
+16. Structured table and figure generation.
 17. Documentation of limitations and claim boundaries.
 
-The workflow is designed so that outputs can be inspected independently instead of only relying on final summary claims.
+The workflow is designed so that outputs can be inspected independently instead of relying only on final summary claims.
 
 ---
 
@@ -113,13 +105,7 @@ These metrics are clinically motivated, but they are not clinical validation met
 
 The main contribution of this case study is not the creation of a new fall detector. The contribution is a reproducible method for evaluating how adversarial degradation changes safety-relevant model behavior.
 
-The workflow shows how to move from:
-
-machine-learning prediction results
-
-to:
-
-fall-vs-non-fall safety-proxy interpretation
+The workflow shows how to move from machine-learning prediction results to fall-vs-non-fall safety-proxy interpretation.
 
 This is important because a technically small or abstract model degradation can correspond to a meaningful change in missed-fall behavior, false alarm behavior, or confidence under failure.
 
@@ -176,7 +162,7 @@ This helps explain not only aggregate metric changes, but also how individual wi
 
 ---
 
-## Research Outputs
+## Reproducible Research Outputs
 
 The standalone repository contains a structured set of research outputs generated from the completed experiment workflow.
 
