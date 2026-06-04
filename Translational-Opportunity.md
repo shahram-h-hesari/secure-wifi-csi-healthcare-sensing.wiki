@@ -1,5 +1,3 @@
-# Translational Opportunity
-
 **A research pathway for moving secure WiFi CSI sensing toward stronger safety-aware evaluation, aging-in-place relevance, and future collaboration without overstating current readiness.**
 
 ---
