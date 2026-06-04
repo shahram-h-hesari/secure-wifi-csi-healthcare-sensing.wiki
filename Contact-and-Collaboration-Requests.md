@@ -4,7 +4,8 @@ https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/ne
 
 For private, institutional, or restricted-data discussions, use the private collaboration inquiry form:
 
-PRIVATE_FORM_LINK_HERE
+[PRIVATE_FORM_LINK_HERE
+](https://docs.google.com/forms/d/e/1FAIpQLSefiSadKROniCT2C94EObJLVtUjIS8CGyzaNhPtcvWq5-n42Q/viewform?usp=publish-editor)
 
 The GitHub form is best for open technical discussion. The private form is best for institutional inquiries, restricted datasets, unpublished work, or conversations that should not begin as a public GitHub issue.
 
