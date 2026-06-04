@@ -1,3 +1,40 @@
+# Contact and Collaboration
+
+**Submit focused collaboration requests related to secure WiFi CSI sensing, adversarial robustness, dataset quality, and safety-aware research evaluation.**
+
+---
+
+## Submit a Collaboration Request
+
+Use the structured collaboration request form for research ideas, dataset suggestions, benchmark extensions, metric feedback, or technical collaboration:
+
+https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/new?template=collaboration_request.yml
+
+This form is the preferred starting point because it keeps requests organized and connected to the main research repository.
+
+For private, institutional, or restricted-data discussions, please use the contact information listed on the GitHub profile or request a private follow-up through GitHub.
+
+---
+
+## Collaboration Areas
+
+This project welcomes focused research collaboration in:
+
+* WiFi CSI sensing datasets and benchmarks
+* fall, respiratory-rate, heart-rate, activity, and human-presence sensing
+* dataset metadata and train/test split review
+* subject, room, and session generalization
+* clean, attacked, and defended model evaluation
+* adversarial robustness and wireless security
+* safety-aware metric translation
+* aging-in-place and human-centered sensing research
+* open-source workflow and documentation improvement
+* translational research planning
+
+Focused contributions in one area are welcome.
+
+---
+
 ## Main Links
 
 ### GitHub Profile
@@ -24,25 +61,6 @@ For suggesting papers, datasets, code releases, adversarial robustness reference
 
 ---
 
-## Collaboration Areas
-
-This project welcomes focused research collaboration in:
-
-* WiFi CSI sensing datasets and benchmarks
-* fall, respiratory-rate, heart-rate, activity, and human-presence sensing
-* dataset metadata and train/test split review
-* subject, room, and session generalization
-* clean, attacked, and defended model evaluation
-* adversarial robustness and wireless security
-* safety-aware metric translation
-* aging-in-place and human-centered sensing research
-* open-source workflow and documentation improvement
-* translational research planning
-
-Focused contributions in one area are welcome.
-
----
-
 ## Best Ways to Engage
 
 The preferred starting point is a focused GitHub issue in the most relevant repository.
@@ -53,16 +71,6 @@ Useful requests may include:
 * an extension to another dataset or sensing task
 * feedback on metadata, metrics, assumptions, or claim boundaries
 * a proposal for adversarial robustness, wireless security, or safety-aware evaluation work
-
----
-
-## Submit a Collaboration Request
-
-Use the structured collaboration request form for research ideas, dataset suggestions, benchmark extensions, metric feedback, or technical collaboration:
-
-https://github.com/shahram-h-hesari/secure-wifi-csi-healthcare-sensing/issues/new?template=collaboration_request.yml
-
-For private, institutional, or restricted-data discussions, please use the contact information listed on the GitHub profile or request a private follow-up through GitHub.
 
 ---
 
