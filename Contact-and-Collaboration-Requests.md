@@ -1,9 +1,3 @@
-# Contact and Collaboration
-
-**Submit focused collaboration requests related to secure WiFi CSI sensing, adversarial robustness, dataset quality, and safety-aware research evaluation.**
-
----
-
 ## Submit a Collaboration Request
 
 Use the structured collaboration request form for research ideas, dataset suggestions, benchmark extensions, metric feedback, or technical collaboration:
