@@ -1,6 +1,6 @@
 # Flagship Case Study: Fall Attack-Safety Demo
 
-**A reproducible WiFi CSI research implementation for clean, attacked, and defended fall-vs-non-fall safety-proxy evaluation.**
+**A public WiFi CSI research case study for clean, attacked, and defended fall-vs-non-fall safety-proxy evaluation.**
 
 ---
 
@@ -14,7 +14,7 @@ https://github.com/shahram-h-hesari/wifi-csi-fall-attack-safety-demo
 
 This standalone repository demonstrates how a public WiFi CSI activity-recognition workflow can be used to evaluate model behavior under clean, attacked, and defended conditions, then translate the results into fall-vs-non-fall safety-proxy metrics.
 
-The case study is intended to make WiFi CSI robustness analysis easier to inspect, reproduce, and extend. It is a research implementation, not a clinical system or medical-device validation.
+The case study is intended to make WiFi CSI robustness analysis easier to inspect, review, and extend. It is a research implementation, not a clinical system or medical-device validation.
 
 ---
 
@@ -24,7 +24,7 @@ Many WiFi CSI sensing papers report technical model performance using metrics su
 
 For fall-related sensing, a model error may correspond to a missed fall window, a false fall alarm, or a high-confidence missed fall prediction. These outcomes are more meaningful for aging-in-place research than accuracy alone.
 
-This case study demonstrates a practical workflow for connecting WiFi CSI activity-recognition data, clean machine-learning baseline evaluation, adversarial perturbation, defense evaluation, fall-vs-non-fall metric translation, confidence analysis, error-pattern analysis, and reproducible research outputs.
+This case study demonstrates a practical workflow for connecting WiFi CSI activity-recognition data, clean machine-learning baseline evaluation, adversarial perturbation, defense evaluation, fall-vs-non-fall metric translation, confidence analysis, error-pattern analysis, and structured research outputs.
 
 ---
 
@@ -39,7 +39,7 @@ The current implementation uses:
 * **Evaluation level:** window-level
 * **Attack setting:** software-level perturbation of processed CSI tensors
 * **Defense setting:** adversarial training baseline
-* **Execution environment:** reproducible Python/PyTorch workflow
+* **Execution environment:** Python/PyTorch workflow
 
 The UT-HAR multiclass labels are converted into a binary fall-vs-non-fall framing for safety-proxy evaluation.
 
@@ -103,7 +103,7 @@ These metrics are clinically motivated, but they are not clinical validation met
 
 ## Main Research Contribution
 
-The main contribution of this case study is not the creation of a new fall detector. The contribution is a reproducible method for evaluating how adversarial degradation changes safety-relevant model behavior.
+The main contribution of this case study is not the creation of a new fall detector. The contribution is a reviewable method for evaluating how adversarial degradation changes safety-relevant model behavior.
 
 The workflow shows how to move from machine-learning prediction results to fall-vs-non-fall safety-proxy interpretation.
 
@@ -162,7 +162,7 @@ This helps explain not only aggregate metric changes, but also how individual wi
 
 ---
 
-## Reproducible Research Outputs
+## Structured Research Outputs
 
 The standalone repository contains a structured set of research outputs generated from the completed experiment workflow.
 
@@ -184,9 +184,9 @@ This structure allows collaborators to inspect the workflow, review the assumpti
 
 ---
 
-## Reproducibility Value
+## Review and Extension Value
 
-The case study is designed as a reproducible research workflow.
+The case study is designed as a public research workflow that can be inspected, reviewed, and extended by collaborators.
 
 It includes:
 
@@ -227,7 +227,7 @@ Those analyses require richer metadata such as timestamps, event IDs, fall start
 
 This case study is:
 
-* a reproducible research implementation
+* a public research implementation
 * a window-level safety-proxy evaluation
 * a clean vs attacked vs defended model comparison
 * a software-level processed-tensor adversarial perturbation study
@@ -281,6 +281,6 @@ The most valuable next step is not simply adding more figures. The strongest nex
 
 The WiFi CSI Fall Attack-Safety Demo is the first concrete implementation of the broader research vision described in this wiki.
 
-It demonstrates how WiFi CSI sensing can be evaluated with a security-first and safety-aware workflow. It also shows why reproducibility, metadata quality, and claim boundaries are essential for trustworthy WiFi sensing research.
+It demonstrates how WiFi CSI sensing can be evaluated with a security-first and safety-aware workflow. It also shows why metadata quality, inspectable outputs, and claim boundaries are essential for trustworthy WiFi sensing research.
 
 The case study is a starting point for broader collaboration in secure WiFi CSI sensing, aging-in-place research, adversarial robustness, dataset design, and safety-aware metric translation.
