@@ -1,7 +1,3 @@
-**A research pathway for moving secure WiFi CSI sensing toward stronger safety-aware evaluation, aging-in-place relevance, and future collaboration without overstating current readiness.**
-
----
-
 ## Overview
 
 This page describes the translational opportunity around secure WiFi CSI sensing for human-centered and aging-in-place research.
