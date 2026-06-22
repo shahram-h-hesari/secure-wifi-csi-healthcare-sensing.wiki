@@ -38,7 +38,7 @@ This collaboration hub is intended for:
 * human-factors researchers
 * clinical-safety collaborators
 * open-source contributors
-* OHSU / ORCATECH / CART-style research collaborators
+* aging-in-place, longitudinal sensing, and clinical-safety research collaborators
 * SBIR/STTR and translational research partners
 * early-stage partners interested in privacy-preserving ambient sensing
 

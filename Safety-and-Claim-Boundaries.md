@@ -303,8 +303,8 @@ Avoid language such as:
 * regulatory-ready
 * deployment-ready
 * real-home validated
-* OHSU-backed
-* CART-approved
+* institution-backed
+* institution-approved
 * clinical alerting system
 * guaranteed safety
 * investor-ready product
